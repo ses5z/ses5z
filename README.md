@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Yusuf 👋
 
-<!--
-**ses5z/ses5z** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business Administration student at **TED University** (Ankara) who builds things with AI.
+I like turning real problems into small, working tools — and shipping them.
 
-Here are some ideas to get you started:
+- 🥉 **3rd place** — OKX TR × Team1 Agentic Hackathon (TimosAI)
+- 🤖 Currently: AI professional development program at Software Persona (TNC Group)
+- 🌍 Speaks Azerbaijani, Turkish and English · learning Russian
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**JobMatch**](https://github.com/ses5z/JobMatch) · [live demo](https://ses5z.github.io/JobMatch/) | ATS-style CV analyzer: match score, missing keywords, ATS checks and fixes for weak bullet points. Runs 100% in the browser. | JavaScript, Vite, Vitest, Playwright |
+| [**TimosAI**](https://github.com/ses5z/TimosAI) | AI trading assistant agent that reads live OKX market data, news and sentiment and explains the market in plain language. 3rd place at the OKX TR × Team1 Agentic Hackathon. | TypeScript, AI agents |
+| [**TEDDY**](https://github.com/ses5z/teddy) | AI assistant concept for TED University students: course info, announcements, academic calendar and a hint-first study mode. | TypeScript |
+
+## What I work with
+
+`AI agents` `Prompt engineering` `Claude Code` `JavaScript` `TypeScript` `HTML/CSS` `Python (learning)` `Marketing & sales`
+
+## Contact
+
+📫 Open to internships and collaborations — [LinkedIn](https://www.linkedin.com/in/yusuf-cem-yilmaz-79132a2b9)
